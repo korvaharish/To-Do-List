@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDO</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chokokutai&family=Dancing+Script:wght@400..700&family=Playwrite+AU+QLD:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <header class="todo-header">
+                <h1>My ToDo List</h1>
+                <p class="Subtitle">Stay Organised and Productive</p>
+            </header>
+            <div class="todo-input-container">
+                <input 
+                type="text"
+                id="todoInput"
+                class="todo-input"
+              placeholder="Add Your MISSION..."
+                />  
+                <button id="addTodobtn">Add</button>
+            </div>
+            <div class="filter-container">
+                <button class="filter-btn all">All Tasks</button>
+                <button class="filter-btn active">Active Tasks</button>
+                <button class="filter-btn completed">Completed Tasks</button> 
+</div>
+ <ul class="todo-list" id="todoList">
+                <li class="todo-item">
+                    <input type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">Take a meeting</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+
+                <li class="todo-item completed">
+                    <input type="checkbox" class="todo-checkbox" checked>
+                    <span class="todo-text">Call a client</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+
+                <li class="todo-item">
+                    <inpu type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">Go to hospital</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+            </ul>
+
+    <div class="todo-footer">
+                <span class="items-left">2 items left</span>
+                <button class="clear-completed">Clear Completed</button>
+            </div>
+ </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

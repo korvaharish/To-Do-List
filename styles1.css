@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Libre Baskerville", serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.todo-app {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header */
+.todo-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(
+        90deg,
+        rgba(131, 58, 180, 1) 0%,
+        rgba(253, 29, 29, 1) 50%,
+        rgba(252, 176, 69, 1) 100%
+    );
+    font-family: "Dancing Script", cursive;
+    color: #fff;
+}
+
+.todo-header h1 {
+    margin-bottom: 5px;
+}
+
+.Subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Input area */
+.todo-input-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px;
+    font-family: "Libre Baskerville", serif;
+    background: #fff;
+}
+
+.todo-input {
+    flex: 1;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid rgba(116, 114, 114, 0.774);
+    border-radius: 5px;
+    outline: none;
+}
+
+.todo-input:focus {
+    border-color: #333;
+}
+
+#todoInput {
+    font-family: "Libre Baskerville", serif;
+}
+
+#addTodobtn {
+    padding: 10px 20px;
+    background: #333;
+    color: white;
+    font-family: "Libre Baskerville", serif;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#addTodobtn:hover {
+    background: #111;
+}
+
+/* Filters */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #fafafa;
+    font-family: "Libre Baskerville", serif;
+}
+
+.filter-btn {
+    padding: 6px 16px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* List */
+.todo-list {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+    background: #fff;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.todo-item:last-child {
+    border-bottom: none;
+}
+
+.todo-item:hover {
+    background-color: #fafafa;
+}
+
+.todo-item.completed {
+    opacity: 0.8;
+}
+
+.todo-checkbox {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.todo-text {
+    flex: 1;
+    font-family: "Libre Baskerville", serif;
+    font-size: 16px;
+    color: #333;
+}
+
+.todo-item.completed .todo-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Delete button */
+.delete-btn {
+    width: 28px;
+    height: 28px;
+    background: transparent;
+    color: #999;
+    border: none;
+    border-radius: 4px;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo-item:hover .delete-btn {
+    opacity: 1;
+}
+
+.delete-btn:hover {
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* Footer */
+.todo-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #fafafa;
+    border-top: 1px solid #eee;
+    font-family: "Libre Baskerville", serif;
+}
+
+.items-left {
+    color: #666;
+    font-size: 14px;
+}
+
+.clear-completed {
+    padding: 6px 12px;
+    background: transparent;
+    color: #666;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: "Libre Baskerville", serif;
+}
+
+.clear-completed:hover {
+    background: #f5f5f5;
+}
+
+/* Scrollbar styling */
+.todo-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.todo-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.todo-list::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.todo-list::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .todo-header h1 {
+        font-size: 2rem;
+    }
+
+    .todo-input-container {
+        flex-direction: column;
+    }
+
+    #addTodobtn {
+        width: 100%;
+    }
+
+    .filter-container {
+        flex-wrap: wrap;
+    }
+
+    .todo-item {
+        padding: 12px 16px;
+    }
+}
